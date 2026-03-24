@@ -1,0 +1,1576 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZU Moda Fitness 💜 — Moda Fitness Feminina | Brasília</title>
+<meta name="description" content="Moda fitness feminina com efeito modelador, zero transparência e conforto real. Loja em Guará II, Brasília. Compre pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* ===== RESET & BASE ===== */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #1a1a1a;
+  background: #000;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* ===== VARIABLES ===== */
+:root {
+  --purple: #8B5CF6;
+  --purple-light: #A78BFA;
+  --purple-dark: #7C3AED;
+  --purple-deep: #6D28D9;
+  --orange: #F97316;
+  --orange-light: #FB923C;
+  --black: #0A0A0A;
+  --white: #FFFFFF;
+  --gray-100: #F5F5F5;
+  --gray-200: #E8E8E8;
+  --gray-300: #CCCCCC;
+  --gold: #D4A854;
+  --gradient-purple: linear-gradient(135deg, #7C3AED 0%, #A78BFA 50%, #7C3AED 100%);
+  --gradient-warm: linear-gradient(135deg, #F97316 0%, #7C3AED 100%);
+  --gradient-dark: linear-gradient(180deg, #0A0A0A 0%, #1A1A1A 100%);
+  --shadow-card: 0 8px 32px rgba(139, 92, 246, 0.15);
+  --shadow-heavy: 0 16px 48px rgba(0,0,0,0.4);
+  --radius: 16px;
+  --radius-sm: 10px;
+}
+
+/* ===== UTILITIES ===== */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.section-padding { padding: 80px 0; }
+.text-purple { color: var(--purple); }
+.text-white { color: var(--white); }
+.text-center { text-align: center; }
+
+/* ===== NAVBAR ===== */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  background: rgba(10, 10, 10, 0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(139, 92, 246, 0.15);
+  transition: all 0.3s ease;
+}
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.logo-img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid var(--purple);
+  object-fit: cover;
+}
+.logo-text {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: var(--white);
+  letter-spacing: 1px;
+}
+.logo-text em {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--purple-light);
+  font-size: 0.85rem;
+  display: block;
+  margin-top: -4px;
+  letter-spacing: 0.5px;
+}
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.nav-rating {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.6);
+}
+.nav-rating .stars {
+  color: #FBBF24;
+  font-size: 0.7rem;
+}
+.nav-cta {
+  background: var(--gradient-purple);
+  color: var(--white);
+  padding: 10px 24px;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+.nav-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(139, 92, 246, 0.4);
+}
+
+/* ===== HERO ===== */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--black);
+  overflow: hidden;
+  padding-top: 60px;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+}
+.hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.45;
+}
+.hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg,
+    rgba(10,10,10,0.4) 0%,
+    rgba(10,10,10,0.15) 30%,
+    rgba(10,10,10,0.5) 65%,
+    rgba(10,10,10,0.97) 100%
+  );
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 720px;
+}
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(139, 92, 246, 0.15);
+  border: 1px solid rgba(139, 92, 246, 0.4);
+  color: var(--purple-light);
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  animation: fadeInUp 0.6s ease-out;
+}
+.hero-badge .stars { color: #FBBF24; }
+.hero h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  font-weight: 900;
+  color: var(--white);
+  line-height: 1.1;
+  margin-bottom: 20px;
+  animation: fadeInUp 0.8s ease-out 0.1s both;
+}
+.hero h1 span {
+  background: var(--gradient-purple);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero-sub {
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  color: rgba(255,255,255,0.75);
+  line-height: 1.6;
+  margin-bottom: 36px;
+  font-weight: 400;
+  animation: fadeInUp 0.8s ease-out 0.2s both;
+}
+.hero-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: center;
+  animation: fadeInUp 0.8s ease-out 0.3s both;
+}
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--gradient-purple);
+  color: var(--white);
+  padding: 18px 44px;
+  border-radius: 50px;
+  font-size: 1.05rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 32px rgba(139, 92, 246, 0.35);
+  position: relative;
+  overflow: hidden;
+}
+.btn-primary::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  transition: left 0.5s ease;
+}
+.btn-primary:hover::before { left: 100%; }
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(139, 92, 246, 0.5);
+}
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  color: var(--white);
+  padding: 14px 32px;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 2px solid rgba(255,255,255,0.2);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.btn-secondary:hover {
+  border-color: var(--purple);
+  color: var(--purple-light);
+}
+.hero-social {
+  margin-top: 28px;
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 1px;
+  animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+.hero-social a {
+  color: var(--purple-light);
+  font-weight: 600;
+}
+.hero-scroll {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  animation: bounce 2s ease-in-out infinite;
+}
+.hero-scroll span {
+  display: block;
+  width: 24px;
+  height: 40px;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-radius: 12px;
+  position: relative;
+}
+.hero-scroll span::after {
+  content: '';
+  width: 4px;
+  height: 8px;
+  background: var(--purple);
+  border-radius: 2px;
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: scroll-dot 2s ease-in-out infinite;
+}
+@keyframes scroll-dot {
+  0%, 100% { opacity: 1; top: 8px; }
+  50% { opacity: 0.3; top: 20px; }
+}
+@keyframes bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(8px); }
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== ESCASSEZ MARQUEE ===== */
+.scarcity-strip {
+  background: var(--black);
+  border-top: 1px solid rgba(139, 92, 246, 0.2);
+  border-bottom: 1px solid rgba(139, 92, 246, 0.2);
+  padding: 18px 0;
+  overflow: hidden;
+}
+.scarcity-track {
+  display: flex;
+  gap: 60px;
+  animation: marquee 25s linear infinite;
+  white-space: nowrap;
+}
+.scarcity-track span {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--purple);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ===== DIFERENCIAIS ===== */
+.diferenciais {
+  background: var(--black);
+  padding: 100px 0;
+  position: relative;
+}
+.diferenciais::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 200px;
+  height: 2px;
+  background: var(--gradient-purple);
+  border-radius: 2px;
+}
+.section-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--purple);
+  margin-bottom: 12px;
+}
+.section-title {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 900;
+  color: var(--white);
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+.section-subtitle {
+  font-size: 1.05rem;
+  color: rgba(255,255,255,0.55);
+  max-width: 560px;
+  margin: 0 auto 60px;
+  line-height: 1.6;
+}
+.diff-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.diff-card {
+  background: linear-gradient(145deg, #141414, #1a1a1a);
+  border: 1px solid rgba(139, 92, 246, 0.1);
+  border-radius: var(--radius);
+  padding: 44px 32px;
+  text-align: center;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+.diff-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--gradient-purple);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.diff-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(139, 92, 246, 0.3);
+  box-shadow: var(--shadow-card);
+}
+.diff-card:hover::before { opacity: 1; }
+.diff-icon {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 24px;
+  background: rgba(139, 92, 246, 0.08);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  border: 1px solid rgba(139, 92, 246, 0.15);
+}
+.diff-card h3 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--white);
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+.diff-card p {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.6;
+}
+
+/* ===== PRODUTOS ===== */
+.produtos {
+  background: linear-gradient(180deg, #0A0A0A 0%, #111 100%);
+  padding: 100px 0;
+}
+.produtos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+.produto-card {
+  background: #141414;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.06);
+  transition: all 0.4s ease;
+  position: relative;
+}
+.produto-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-heavy);
+  border-color: rgba(139, 92, 246, 0.2);
+}
+.produto-img {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3/4;
+  overflow: hidden;
+  background: #1a1a1a;
+}
+.produto-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.produto-card:hover .produto-img img {
+  transform: scale(1.05);
+}
+.produto-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: var(--purple);
+  color: var(--white);
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  z-index: 2;
+}
+.produto-badge.exclusive {
+  background: var(--orange);
+  color: var(--white);
+}
+.produto-badge.limited {
+  background: linear-gradient(135deg, var(--orange), var(--purple));
+}
+.produto-quick {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  right: 14px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+  z-index: 2;
+}
+.produto-card:hover .produto-quick {
+  opacity: 1;
+  transform: translateY(0);
+}
+.produto-quick a {
+  display: block;
+  background: var(--gradient-purple);
+  color: var(--white);
+  text-align: center;
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.produto-info {
+  padding: 22px 20px;
+}
+.produto-info h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 6px;
+}
+.produto-info p {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.45);
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+.produto-tag {
+  display: inline-block;
+  background: rgba(139, 92, 246, 0.1);
+  color: var(--purple-light);
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* ===== COMO FUNCIONA ===== */
+.como-funciona {
+  background: var(--black);
+  padding: 100px 0;
+  position: relative;
+}
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  position: relative;
+}
+.steps-grid::before {
+  content: '';
+  position: absolute;
+  top: 56px;
+  left: 15%;
+  right: 15%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--purple), transparent);
+  opacity: 0.3;
+}
+.step-card { text-align: center; position: relative; }
+.step-number {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 24px;
+  background: var(--gradient-purple);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: var(--white);
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 8px 32px rgba(139, 92, 246, 0.3);
+}
+.step-card h3 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--white);
+  margin-bottom: 10px;
+}
+.step-card p {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.6;
+  max-width: 260px;
+  margin: 0 auto;
+}
+.step-emoji {
+  font-size: 2rem;
+  margin-bottom: 12px;
+  display: block;
+}
+
+/* ===== DEPOIMENTOS ===== */
+.depoimentos {
+  background: linear-gradient(180deg, #0A0A0A 0%, #111 50%, #0A0A0A 100%);
+  padding: 100px 0;
+}
+.depo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.depo-card {
+  background: #141414;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: var(--radius);
+  padding: 36px 28px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+.depo-card:hover {
+  border-color: rgba(139, 92, 246, 0.2);
+  transform: translateY(-4px);
+}
+.depo-stars {
+  color: #FBBF24;
+  font-size: 1rem;
+  margin-bottom: 18px;
+  letter-spacing: 2px;
+}
+.depo-text {
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.7);
+  line-height: 1.7;
+  margin-bottom: 24px;
+  font-style: italic;
+}
+.depo-source {
+  font-size: 0.7rem;
+  color: rgba(255,255,255,0.25);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.depo-author {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.depo-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--gradient-purple);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--white);
+}
+.depo-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--white);
+}
+.depo-detail {
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.35);
+  margin-top: 2px;
+}
+.depo-verified {
+  font-size: 0.72rem;
+  color: var(--purple);
+  font-weight: 600;
+  margin-top: 2px;
+}
+.depo-google-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 48px;
+  padding: 20px;
+  background: #141414;
+  border-radius: var(--radius);
+  border: 1px solid rgba(255,255,255,0.06);
+}
+.depo-google-badge .score {
+  font-size: 2.4rem;
+  font-weight: 900;
+  color: var(--white);
+}
+.depo-google-badge .stars {
+  color: #FBBF24;
+  font-size: 1.1rem;
+}
+.depo-google-badge .count {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.45);
+}
+.depo-google-badge .label {
+  font-size: 0.7rem;
+  color: rgba(255,255,255,0.3);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ===== INSTAGRAM FEED ===== */
+.insta-section {
+  background: var(--black);
+  padding: 80px 0;
+}
+.insta-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+.insta-item {
+  aspect-ratio: 1;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+.insta-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.insta-item::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(139, 92, 246, 0.0);
+  transition: all 0.3s ease;
+}
+.insta-item:hover::after {
+  background: rgba(139, 92, 246, 0.3);
+}
+.insta-item:hover img {
+  transform: scale(1.08);
+}
+.insta-cta {
+  text-align: center;
+  margin-top: 40px;
+}
+.insta-cta a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--purple-light);
+  font-size: 1rem;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+.insta-cta a:hover { color: var(--white); }
+
+/* ===== FAQ ===== */
+.faq {
+  background: linear-gradient(180deg, #0A0A0A 0%, #111 100%);
+  padding: 100px 0;
+}
+.faq-list {
+  max-width: 700px;
+  margin: 0 auto;
+}
+.faq-item {
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  color: var(--white);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: left;
+  padding: 24px 0;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  transition: color 0.3s ease;
+}
+.faq-question:hover { color: var(--purple-light); }
+.faq-icon {
+  font-size: 1.4rem;
+  color: var(--purple);
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+  font-weight: 300;
+}
+.faq-item.active .faq-icon { transform: rotate(45deg); }
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.4s ease;
+}
+.faq-item.active .faq-answer { max-height: 200px; }
+.faq-answer p {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.55);
+  line-height: 1.7;
+  padding-bottom: 24px;
+}
+
+/* ===== CTA FINAL ===== */
+.cta-final {
+  background: var(--black);
+  padding: 100px 0;
+  position: relative;
+  overflow: hidden;
+}
+.cta-final::before {
+  content: '';
+  position: absolute;
+  top: -200px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+.cta-box {
+  max-width: 520px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+.cta-box h2 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 900;
+  color: var(--white);
+  margin-bottom: 12px;
+  line-height: 1.1;
+}
+.cta-box h2 span {
+  background: var(--gradient-purple);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.cta-box .cta-sub {
+  color: rgba(255,255,255,0.5);
+  font-size: 1rem;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+.cta-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.cta-form input {
+  width: 100%;
+  padding: 18px 24px;
+  background: #141414;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--radius-sm);
+  color: var(--white);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.95rem;
+  transition: border-color 0.3s ease;
+  outline: none;
+}
+.cta-form input::placeholder { color: rgba(255,255,255,0.3); }
+.cta-form input:focus { border-color: var(--purple); }
+.cta-form .btn-primary {
+  width: 100%;
+  justify-content: center;
+  padding: 20px;
+  font-size: 1rem;
+}
+.cta-secure {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 18px;
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.3);
+}
+
+/* ===== INFO BAR ===== */
+.info-bar {
+  background: #0d0d0d;
+  border-top: 1px solid rgba(139, 92, 246, 0.1);
+  border-bottom: 1px solid rgba(139, 92, 246, 0.1);
+  padding: 28px 0;
+}
+.info-items {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: rgba(255,255,255,0.5);
+  font-size: 0.85rem;
+}
+.info-item .icon {
+  font-size: 1.1rem;
+}
+.info-item strong {
+  color: var(--white);
+  font-weight: 700;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #050505;
+  border-top: 1px solid rgba(255,255,255,0.05);
+  padding: 50px 0 30px;
+}
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.footer-brand p {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.35);
+  line-height: 1.6;
+  max-width: 300px;
+  margin-top: 12px;
+}
+.footer-links h4 {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--purple);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+.footer-links a {
+  display: block;
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.45);
+  margin-bottom: 10px;
+  transition: color 0.3s ease;
+}
+.footer-links a:hover { color: var(--purple-light); }
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255,255,255,0.05);
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.25);
+}
+
+/* ===== WHATSAPP FLOAT ===== */
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 1000;
+  width: 62px;
+  height: 62px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 24px rgba(37, 211, 102, 0.4);
+  transition: all 0.3s ease;
+  animation: float-pulse 2s ease-in-out infinite;
+}
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 32px rgba(37, 211, 102, 0.6);
+}
+.whatsapp-float svg {
+  width: 30px;
+  height: 30px;
+  fill: #fff;
+}
+@keyframes float-pulse {
+  0%, 100% { box-shadow: 0 6px 24px rgba(37, 211, 102, 0.4); }
+  50% { box-shadow: 0 6px 32px rgba(37, 211, 102, 0.6); }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (min-width: 769px) {
+  .nav-rating { display: flex; }
+}
+@media (max-width: 992px) {
+  .diff-grid, .steps-grid, .depo-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .diff-card:last-child, .step-card:last-child {
+    grid-column: 1 / -1;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  .produtos-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .insta-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 768px) {
+  .section-padding { padding: 60px 0; }
+  .diferenciais, .produtos, .como-funciona, .depoimentos, .faq, .cta-final { padding: 70px 0; }
+  .hero { min-height: 100svh; }
+  .hero h1 { font-size: 2rem; }
+  .diff-grid { grid-template-columns: 1fr; gap: 16px; }
+  .diff-card:last-child { max-width: none; }
+  .diff-card { padding: 32px 24px; }
+  .produtos-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .produto-info { padding: 16px 14px; }
+  .produto-info h3 { font-size: 0.9rem; }
+  .produto-info p { font-size: 0.78rem; margin-bottom: 10px; }
+  .steps-grid { grid-template-columns: 1fr; gap: 40px; }
+  .steps-grid::before { display: none; }
+  .step-card:last-child { max-width: none; }
+  .depo-grid { grid-template-columns: 1fr; gap: 16px; }
+  .depo-card { padding: 28px 22px; }
+  .insta-grid { grid-template-columns: repeat(2, 1fr); gap: 4px; }
+  .footer-inner { flex-direction: column; gap: 32px; }
+  .produto-quick { opacity: 1; transform: translateY(0); }
+  .info-items { gap: 20px; }
+  .info-item { font-size: 0.78rem; }
+}
+@media (max-width: 400px) {
+  .hero h1 { font-size: 1.7rem; }
+  .btn-primary { padding: 16px 32px; font-size: 0.9rem; }
+  .produtos-grid { grid-template-columns: 1fr; gap: 20px; }
+}
+
+/* ===== SCROLL ANIMATIONS ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="navbar-inner">
+    <a href="#" class="logo">
+      <img src="https://instagram.fbsb3-1.fna.fbcdn.net/v/t51.2885-19/464567637_1671383790074188_5039623939608726147_n.jpg" alt="ZU Moda Fitness" class="logo-img" crossorigin="anonymous" referrerpolicy="no-referrer">
+      <div class="logo-text">ZU <em>Moda Fitness</em></div>
+    </a>
+    <div class="nav-right">
+      <div class="nav-rating">
+        <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <span>5.0 (78 avaliações)</span>
+      </div>
+      <a href="https://wa.me/5561998397974?text=Oi!%20Quero%20conhecer%20os%20looks%20da%20ZU%20Moda%20Fitness%20%F0%9F%92%9C" class="nav-cta" target="_blank" rel="noopener">
+        Comprar agora
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <img src="https://instagram.fbsb3-1.fna.fbcdn.net/v/t51.82787-15/649520794_18039874991768270_7771543150563243831_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=58cdad&_nc_ohc=A7fhyFNE7lEQ7kNvwGDijLN&_nc_oc=AdqJ6_vflvol1sgeailanb0HarNOH6l30pvnXoKS-neN_sIlnJXmINLMTUcnnjvSrF11EUU6h2F2q_iheUspw6py&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fbsb3-1.fna&_nc_gid=FVgY6JEURzNDznP--nylRQ&_nc_ss=7a32e&oh=00_AfzxuXVZ5hxCP4xKxXxTtFTzkd1cVVs2lmSDi3_jsuaLrw&oe=69C7D92E" alt="Conjunto Equilibrium - ZU Moda Fitness" crossorigin="anonymous" referrerpolicy="no-referrer">
+  </div>
+  <div class="hero-content">
+    <span class="hero-badge"><span class="stars">&#9733; 5.0</span> &bull; Peças Limitadas &bull; Guará II, Brasília</span>
+    <h1>Praticidade e <span>elegância</span> no seu treino &#x1F49C;</h1>
+    <p class="hero-sub">Malhas premium, zero transparência e efeito modelador. Tudo cuidadosamente escolhido para valorizar seu corpo.</p>
+    <div class="hero-buttons">
+      <a href="https://wa.me/5561998397974?text=Oi!%20Quero%20conhecer%20os%20looks%20da%20ZU%20Moda%20Fitness%20%F0%9F%92%9C" class="btn-primary" target="_blank" rel="noopener">
+        Chamar no WhatsApp &#x1F4AC;
+      </a>
+      <a href="#produtos" class="btn-secondary">Ver coleção &#x2193;</a>
+    </div>
+    <p class="hero-social">Siga no Instagram &#x2192; <a href="https://www.instagram.com/zu.modafitness/" target="_blank" rel="noopener">@zu.modafitness</a></p>
+  </div>
+  <div class="hero-scroll"><span></span></div>
+</section>
+
+<!-- MARQUEE ESCASSEZ -->
+<div class="scarcity-strip">
+  <div class="scarcity-track">
+    <span>&#x1F49C; Peças Limitadas</span>
+    <span>&#x2728; Loja em Guará II, Brasília</span>
+    <span>&#x1F4A5; Efeito Modelador</span>
+    <span>&#x1F6E1;&#xFE0F; Zero Transparência</span>
+    <span>&#x2B50; 5.0 no Google — 78 avaliações</span>
+    <span>&#x1F4E6; Entrega em todo DF</span>
+    <span>&#x1F49C; Peças Limitadas</span>
+    <span>&#x2728; Loja em Guará II, Brasília</span>
+    <span>&#x1F4A5; Efeito Modelador</span>
+    <span>&#x1F6E1;&#xFE0F; Zero Transparência</span>
+    <span>&#x2B50; 5.0 no Google — 78 avaliações</span>
+    <span>&#x1F4E6; Entrega em todo DF</span>
+    <span>&#x1F49C; Peças Limitadas</span>
+    <span>&#x2728; Loja em Guará II, Brasília</span>
+    <span>&#x1F4A5; Efeito Modelador</span>
+    <span>&#x1F6E1;&#xFE0F; Zero Transparência</span>
+    <span>&#x2B50; 5.0 no Google — 78 avaliações</span>
+    <span>&#x1F4E6; Entrega em todo DF</span>
+  </div>
+</div>
+
+<!-- DIFERENCIAIS -->
+<section class="diferenciais" id="diferenciais">
+  <div class="container text-center">
+    <span class="section-label reveal">Por que a ZU?</span>
+    <h2 class="section-title reveal">Não é só roupa de treino.<br>É <span class="text-purple">confiança</span> no corpo.</h2>
+    <p class="section-subtitle reveal">Cada peça foi pensada para valorizar suas curvas e te dar segurança total, da academia ao espelho.</p>
+    <div class="diff-grid">
+      <div class="diff-card reveal reveal-delay-1">
+        <div class="diff-icon">&#x1F48E;</div>
+        <h3>Efeito modelador que valoriza o corpo</h3>
+        <p>Malhas premium como Yoggy, Nagoya e Wonder que definem a silhueta e realçam suas curvas naturalmente.</p>
+      </div>
+      <div class="diff-card reveal reveal-delay-2">
+        <div class="diff-icon">&#x1F6E1;&#xFE0F;</div>
+        <h3>Zero transparência — segurança total no treino</h3>
+        <p>Tecido com dupla camada. Agacha, levanta, faz o que quiser — sem preocupação nenhuma.</p>
+      </div>
+      <div class="diff-card reveal reveal-delay-3">
+        <div class="diff-icon">&#x2728;</div>
+        <h3>Conforto e estilo para qualquer momento</h3>
+        <p>Do treino pesado ao café com as amigas. Peças que funcionam em qualquer cenário com elegância.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUTOS -->
+<section class="produtos" id="produtos">
+  <div class="container text-center">
+    <span class="section-label reveal">Coleção</span>
+    <h2 class="section-title reveal">Looks que <span class="text-purple">chamam atenção</span></h2>
+    <p class="section-subtitle reveal">Peças exclusivas cuidadosamente escolhidas. Quando acaba, não volta.</p>
+    <div class="produtos-grid">
+      <!-- Card 1: Conjunto Velvet -->
+      <div class="produto-card reveal reveal-delay-1">
+        <div class="produto-img">
+          <span class="produto-badge">Destaque</span>
+          <img src="https://instagram.fbsb3-1.fna.fbcdn.net/v/t51.82787-15/653594030_18041187386768270_1174273606745726558_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=58cdad&_nc_ohc=vCMhyJ5K8H4Q7kNvwFD1Tqg&_nc_oc=AdoMIKD-Bfmi_wtiH5mpbVrQN_d7iGzXMmBrT9At5mFJPYKEH5n_Hd2t0WTeF3fIIJ2fEzNKv22dTLkN2oDc1Olq&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fbsb3-1.fna&_nc_gid=FVgY6JEURzNDznP--nylRQ&_nc_ss=7a32e&oh=00_AfyXR2UTFrgxHsAoCuMTBnkTdgTxug5V7_JVAUkOEjSUKA&oe=69C7E3A5" alt="Conjunto Velvet - ZU Moda Fitness" crossorigin="anonymous" referrerpolicy="no-referrer" loading="lazy">
+          <div class="produto-quick">
+            <a href="https://wa.me/5561998397974?text=Oi!%20Quero%20o%20Conjunto%20Velvet%20%F0%9F%92%9C" target="_blank" rel="noopener">Eu quero &#x1F49C;</a>
+          </div>
+        </div>
+        <div class="produto-info">
+          <h3>Conjunto Velvet</h3>
+          <p>Malha Yoggy com toque macio, alta elasticidade e conforto durante o treino</p>
+          <span class="produto-tag">Malha Yoggy</span>
+        </div>
+      </div>
+      <!-- Card 2: Conjunto Moon -->
+      <div class="produto-card reveal reveal-delay-2">
+        <div class="produto-img">
+          <span class="produto-badge exclusive">Exclusivo</span>
+          <img src="https://instagram.fbsb3-1.fna.fbcdn.net/v/t51.82787-15/650737067_18040607039768270_32833551176779823_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=58cdad&_nc_ohc=tuWpG1XGOFoQ7kNvwEnszj6&_nc_oc=Ado6FRSqG7p9MxmpQsOSHI2UwMzSvWmcRuc3kYuqpApM-lYSXkGr4GzpvcTSmbYSjFg_Ahhjpx5tn9yUJ4mdr077&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fbsb3-1.fna&_nc_gid=FVgY6JEURzNDznP--nylRQ&_nc_ss=7a32e&oh=00_AfwpLQWuQeinTk35h2tIqXclj54gBRQl3TVHnsplXiP3Tg&oe=69C803B0" alt="Conjunto Moon - ZU Moda Fitness" crossorigin="anonymous" referrerpolicy="no-referrer" loading="lazy">
+          <div class="produto-quick">
+            <a href="https://wa.me/5561998397974?text=Oi!%20Quero%20o%20Conjunto%20Moon%20%F0%9F%92%9C" target="_blank" rel="noopener">Eu quero &#x1F49C;</a>
+          </div>
+        </div>
+        <div class="produto-info">
+          <h3>Conjunto Moon &#x2728;</h3>
+          <p>A cara do verão — confortável, atemporal e não passa despercebido</p>
+          <span class="produto-tag">Atemporal</span>
+        </div>
+      </div>
+      <!-- Card 3: Conjunto Equilibrium -->
+      <div class="produto-card reveal reveal-delay-3">
+        <div class="produto-img">
+          <span class="produto-badge limited">Limitado</span>
+          <img src="https://instagram.fbsb3-1.fna.fbcdn.net/v/t51.82787-15/649520794_18039874991768270_7771543150563243831_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=58cdad&_nc_ohc=A7fhyFNE7lEQ7kNvwGDijLN&_nc_oc=AdqJ6_vflvol1sgeailanb0HarNOH6l30pvnXoKS-neN_sIlnJXmINLMTUcnnjvSrF11EUU6h2F2q_iheUspw6py&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fbsb3-1.fna&_nc_gid=FVgY6JEURzNDznP--nylRQ&_nc_ss=7a32e&oh=00_AfzxuXVZ5hxCP4xKxXxTtFTzkd1cVVs2lmSDi3_jsuaLrw&oe=69C7D92E" alt="Conjunto Equilibrium - ZU Moda Fitness" crossorigin="anonymous" referrerpolicy="no-referrer" loading="lazy">
+          <div class="produto-quick">
+            <a href="https://wa.me/5561998397974?text=Oi!%20Quero%20o%20Conjunto%20Equilibrium%20%F0%9F%92%9C" target="_blank" rel="noopener">Eu quero &#x1F49C;</a>
+          </div>
+        </div>
+        <div class="produto-info">
+          <h3>Conjunto Equilibrium</h3>
+          <p>Marcante e sofisticado — combina intensidade e elegância com malha Nagoya</p>
+          <span class="produto-tag">Malha Nagoya</span>
+        </div>
+      </div>
+      <!-- Card 4: Conjunto AUTHENTIC -->
+      <div class="produto-card reveal reveal-delay-1">
+        <div class="produto-img">
+          <img src="https://instagram.fbsb3-1.fna.fbcdn.net/v/t51.71878-15/624194109_1239773068103777_7364073224259285801_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&ccb=7-5&_nc_sid=58cdad&_nc_ohc=bHMineyggvQQ7kNvwH3g1KR&_nc_oc=AdqM9liqnYoLMxv85u9mtvBOI0YN4fcyvmKyXDtC3qcE-mG61Ac9X-_KpT20MeIfLyWwKIkZHD6IfnH5Td2T26tt&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fbsb3-1.fna&_nc_gid=FVgY6JEURzNDznP--nylRQ&_nc_ss=7a32e&oh=00_AfwuRgFVp3VL5bZPlQTEOBTpLZTvecMalWpuiwRXa9YH9Q&oe=69C7DAB1" alt="Conjunto AUTHENTIC - ZU Moda Fitness" crossorigin="anonymous" referrerpolicy="no-referrer" loading="lazy">
+          <span class="produto-badge">Hit</span>
+          <div class="produto-quick">
+            <a href="https://wa.me/5561998397974?text=Oi!%20Quero%20o%20Conjunto%20AUTHENTIC%20%F0%9F%92%9C" target="_blank" rel="noopener">Eu quero &#x1F49C;</a>
+          </div>
+        </div>
+        <div class="produto-info">
+          <h3>Conjunto AUTHENTIC</h3>
+          <p>Para mulheres que não dispensam conforto e estilo no treino</p>
+          <span class="produto-tag">Conforto + Estilo</span>
+        </div>
+      </div>
+      <!-- Card 5: Conjunto Hive -->
+      <div class="produto-card reveal reveal-delay-2">
+        <div class="produto-img">
+          <img src="https://instagram.fbsb3-1.fna.fbcdn.net/v/t51.82787-15/612065298_18032871800768270_4015665336775373719_n.jpg?stp=dst-jpg_e35_p1080x1080_sh0.08_tt6&_nc_cat=102&ccb=7-5&_nc_sid=58cdad&_nc_ohc=p6rMvlOyyt0Q7kNvwHmowdB&_nc_oc=Adqhk5oxPZ70PfftM40AYHEmtd53e6lb_W7eCiJ1PXKIItgjBF_GkMIJqNHhYf897VrRa3V-03iKIhTWzP_UF2a3&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fbsb3-1.fna&_nc_gid=FVgY6JEURzNDznP--nylRQ&_nc_ss=7a32e&oh=00_AfxWF7fIg1IMzn3JfuDo-NZZHKDvmrEWSdrCcYTfdOo9Pw&oe=69C7FE12" alt="Conjunto Hive - ZU Moda Fitness" crossorigin="anonymous" referrerpolicy="no-referrer" loading="lazy">
+          <span class="produto-badge exclusive">Novo</span>
+          <div class="produto-quick">
+            <a href="https://wa.me/5561998397974?text=Oi!%20Quero%20o%20Conjunto%20Hive%20%F0%9F%92%9C" target="_blank" rel="noopener">Eu quero &#x1F49C;</a>
+          </div>
+        </div>
+        <div class="produto-info">
+          <h3>Conjunto Hive</h3>
+          <p>Malhas Wonder e Nagoya — motivação que você precisava no treino</p>
+          <span class="produto-tag">Malha Wonder</span>
+        </div>
+      </div>
+      <!-- Card 6: Macaquinho Haze -->
+      <div class="produto-card reveal reveal-delay-3">
+        <div class="produto-img">
+          <img src="https://instagram.fbsb3-1.fna.fbcdn.net/v/t51.71878-15/590535780_1235003478477449_7691616849793292737_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&ccb=7-5&_nc_sid=58cdad&_nc_ohc=fETn7HDgfoIQ7kNvwGbYJ2S&_nc_oc=Adr1CAeINrkglMm_rUd6jz3Rt3HV1dry0ZR4S-QAi4_8xvXFJWOdXcVjaOF2q4UVyjwizo8m5EjX2hzgxG9oYmty&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fbsb3-1.fna&_nc_gid=FVgY6JEURzNDznP--nylRQ&_nc_ss=7a32e&oh=00_Afxha3vNb_XaXt8XbJKxgPg1ic9FOC8YnhkTPE2p61-CTQ&oe=69C7D2AC" alt="Macaquinho Haze - ZU Moda Fitness" crossorigin="anonymous" referrerpolicy="no-referrer" loading="lazy">
+          <span class="produto-badge limited">Charme</span>
+          <div class="produto-quick">
+            <a href="https://wa.me/5561998397974?text=Oi!%20Quero%20o%20Macaquinho%20Haze%20%F0%9F%92%9C" target="_blank" rel="noopener">Eu quero &#x1F49C;</a>
+          </div>
+        </div>
+        <div class="produto-info">
+          <h3>Macaquinho Haze</h3>
+          <p>Puro charme em malha canelada — peça sem defeitos, confortável e elegante</p>
+          <span class="produto-tag">Malha Canelada</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="como-funciona" id="como-funciona">
+  <div class="container text-center">
+    <span class="section-label reveal">Simples e rápido</span>
+    <h2 class="section-title reveal">Como <span class="text-purple">funciona</span></h2>
+    <p class="section-subtitle reveal">3 passos entre você e o look perfeito pro treino.</p>
+    <div class="steps-grid">
+      <div class="step-card reveal reveal-delay-1">
+        <span class="step-emoji">&#x1F6CD;&#xFE0F;</span>
+        <div class="step-number">1</div>
+        <h3>Escolha seu look</h3>
+        <p>Navegue pelos nossos conjuntos e encontre o que combina com seu estilo.</p>
+      </div>
+      <div class="step-card reveal reveal-delay-2">
+        <span class="step-emoji">&#x1F4F2;</span>
+        <div class="step-number">2</div>
+        <h3>Chame no WhatsApp</h3>
+        <p>Fale direto com a gente pelo (61) 99839-7974. Atendimento rápido e personalizado.</p>
+      </div>
+      <div class="step-card reveal reveal-delay-3">
+        <span class="step-emoji">&#x1F49C;</span>
+        <div class="step-number">3</div>
+        <h3>Receba e arrase no treino</h3>
+        <p>Retire na loja no Guará II ou receba em casa. Vista-se e arrasa!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="depoimentos" id="depoimentos">
+  <div class="container text-center">
+    <span class="section-label reveal">Avaliações reais</span>
+    <h2 class="section-title reveal">Quem veste <span class="text-purple">não larga</span></h2>
+    <p class="section-subtitle reveal">Avaliações reais do nosso Google. Nota 5.0 com 78 avaliações.</p>
+    <div class="depo-grid">
+      <div class="depo-card reveal reveal-delay-1">
+        <div class="depo-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <div class="depo-source">Google Maps</div>
+        <p class="depo-text">"Tudo perfeito, muito bem costurado, tecidos de ótima qualidade. Recomendo."</p>
+        <div class="depo-author">
+          <div class="depo-avatar">D</div>
+          <div>
+            <div class="depo-name">Dri Muzareli</div>
+            <div class="depo-detail">Local Guide &bull; 77 avaliações</div>
+            <div class="depo-verified">&#10003; Avaliação verificada no Google</div>
+          </div>
+        </div>
+      </div>
+      <div class="depo-card reveal reveal-delay-2">
+        <div class="depo-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <div class="depo-source">Google Maps</div>
+        <p class="depo-text">"Ótimo atendimento, e entrega rápida. Amei o produto, material muito confortável e de ótima qualidade."</p>
+        <div class="depo-author">
+          <div class="depo-avatar">E</div>
+          <div>
+            <div class="depo-name">Elisandra Sousa</div>
+            <div class="depo-detail">Brasília, DF</div>
+            <div class="depo-verified">&#10003; Avaliação verificada no Google</div>
+          </div>
+        </div>
+      </div>
+      <div class="depo-card reveal reveal-delay-3">
+        <div class="depo-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <div class="depo-source">Google Maps</div>
+        <p class="depo-text">"São maravilhosos, confortáveis, veste bem. Entrega super rápido. Estou muito feliz em conhecer a ZU!"</p>
+        <div class="depo-author">
+          <div class="depo-avatar">R</div>
+          <div>
+            <div class="depo-name">Regina Kátia</div>
+            <div class="depo-detail">Brasília, DF</div>
+            <div class="depo-verified">&#10003; Avaliação verificada no Google</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="depo-google-badge reveal">
+      <div>
+        <div class="score">5.0</div>
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      </div>
+      <div>
+        <div class="count">78 avaliações no Google</div>
+        <div class="label">Nota máxima &bull; 100% 5 estrelas</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM FEED -->
+<section class="insta-section" id="instagram">
+  <div class="container text-center">
+    <span class="section-label reveal">@zu.modafitness</span>
+    <h2 class="section-title reveal" style="margin-bottom: 40px;">Segue a gente no <span class="text-purple">Instagram</span></h2>
+    <div class="insta-grid reveal">
+      <a href="https://www.instagram.com/zu.modafitness/p/DWJlguFDgDw/" target="_blank" rel="noopener" class="insta-item">
+        <img src="https://instagram.fbsb3-1.fna.fbcdn.net/v/t51.82787-15/655226846_18041667824768270_7613290166209049221_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=58cdad&_nc_ohc=UIZskqYMAaEQ7kNvwEwtibc&_nc_oc=AdqWEQuXASWzqX6NnCltUShb-rCAvt2oe-NZrMf4mPU6zmmEMiwVVIGUEfeb2NULGVoYSf8GW-9gXFQfdxk1nK76&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fbsb3-1.fna&_nc_gid=FVgY6JEURzNDznP--nylRQ&_nc_ss=7a32e&oh=00_AfxqzrRGLQT4JIPBq3xp4bv7vknuSQe5IrtZcFtkUIR-Zw&oe=69C7D3A8" alt="Blusa SOFT" crossorigin="anonymous" referrerpolicy="no-referrer" loading="lazy">
+      </a>
+      <a href="https://www.instagram.com/zu.modafitness/p/DWBjuWVDlIf/" target="_blank" rel="noopener" class="insta-item">
+        <img src="https://instagram.fbsb3-1.fna.fbcdn.net/v/t51.82787-15/653594030_18041187386768270_1174273606745726558_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ccb=7-5&_nc_sid=58cdad&_nc_ohc=vCMhyJ5K8H4Q7kNvwFD1Tqg&_nc_oc=AdoMIKD-Bfmi_wtiH5mpbVrQN_d7iGzXMmBrT9At5mFJPYKEH5n_Hd2t0WTeF3fIIJ2fEzNKv22dTLkN2oDc1Olq&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fbsb3-1.fna&_nc_gid=FVgY6JEURzNDznP--nylRQ&_nc_ss=7a32e&oh=00_AfyXR2UTFrgxHsAoCuMTBnkTdgTxug5V7_JVAUkOEjSUKA&oe=69C7E3A5" alt="Conjunto Velvet" crossorigin="anonymous" referrerpolicy="no-referrer" loading="lazy">
+      </a>
+      <a href="https://www.instagram.com/zu.modafitness/p/DV34hWGkfhS/" target="_blank" rel="noopener" class="insta-item">
+        <img src="https://instagram.fbsb3-1.fna.fbcdn.net/v/t51.82787-15/650737067_18040607039768270_32833551176779823_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=58cdad&_nc_ohc=tuWpG1XGOFoQ7kNvwEnszj6&_nc_oc=Ado6FRSqG7p9MxmpQsOSHI2UwMzSvWmcRuc3kYuqpApM-lYSXkGr4GzpvcTSmbYSjFg_Ahhjpx5tn9yUJ4mdr077&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fbsb3-1.fna&_nc_gid=FVgY6JEURzNDznP--nylRQ&_nc_ss=7a32e&oh=00_AfwpLQWuQeinTk35h2tIqXclj54gBRQl3TVHnsplXiP3Tg&oe=69C803B0" alt="Conjunto Moon" crossorigin="anonymous" referrerpolicy="no-referrer" loading="lazy">
+      </a>
+      <a href="https://www.instagram.com/zu.modafitness/p/DVrFutAEYNg/" target="_blank" rel="noopener" class="insta-item">
+        <img src="https://instagram.fbsb3-1.fna.fbcdn.net/v/t51.82787-15/649520794_18039874991768270_7771543150563243831_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ccb=7-5&_nc_sid=58cdad&_nc_ohc=A7fhyFNE7lEQ7kNvwGDijLN&_nc_oc=AdqJ6_vflvol1sgeailanb0HarNOH6l30pvnXoKS-neN_sIlnJXmINLMTUcnnjvSrF11EUU6h2F2q_iheUspw6py&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fbsb3-1.fna&_nc_gid=FVgY6JEURzNDznP--nylRQ&_nc_ss=7a32e&oh=00_AfzxuXVZ5hxCP4xKxXxTtFTzkd1cVVs2lmSDi3_jsuaLrw&oe=69C7D92E" alt="Conjunto Equilibrium" crossorigin="anonymous" referrerpolicy="no-referrer" loading="lazy">
+      </a>
+      <a href="https://www.instagram.com/zu.modafitness/p/DVqsgf-jsXy/" target="_blank" rel="noopener" class="insta-item">
+        <img src="https://instagram.fbsb3-1.fna.fbcdn.net/v/t51.82787-15/649347528_18039853025768270_3814809480891799939_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ccb=7-5&_nc_sid=58cdad&_nc_ohc=uk-lTyCypa4Q7kNvwEHHVrW&_nc_oc=AdoqOjxd7LVi49sf120aZCh_dEVlIlPE9zI_tWwS-L92YQR6pA4DAu7p61JmstpDD5KD8KBgTei8S6C9Uue-kw9x&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fbsb3-1.fna&_nc_gid=FVgY6JEURzNDznP--nylRQ&_nc_ss=7a32e&oh=00_AfyycS6C_8cmcLRtyQUk2FqPhDue1reTedyngrsaLbGE5A&oe=69C7E9B1" alt="Produtos ZU" crossorigin="anonymous" referrerpolicy="no-referrer" loading="lazy">
+      </a>
+      <a href="https://www.instagram.com/zu.modafitness/p/DTOI0ECEQ53/" target="_blank" rel="noopener" class="insta-item">
+        <img src="https://instagram.fbsb3-1.fna.fbcdn.net/v/t51.82787-15/612065298_18032871800768270_4015665336775373719_n.jpg?stp=dst-jpg_e35_p1080x1080_sh0.08_tt6&_nc_cat=102&ccb=7-5&_nc_sid=58cdad&_nc_ohc=p6rMvlOyyt0Q7kNvwHmowdB&_nc_oc=Adqhk5oxPZ70PfftM40AYHEmtd53e6lb_W7eCiJ1PXKIItgjBF_GkMIJqNHhYf897VrRa3V-03iKIhTWzP_UF2a3&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fbsb3-1.fna&_nc_gid=FVgY6JEURzNDznP--nylRQ&_nc_ss=7a32e&oh=00_AfxWF7fIg1IMzn3JfuDo-NZZHKDvmrEWSdrCcYTfdOo9Pw&oe=69C7FE12" alt="Bolsas e acessórios" crossorigin="anonymous" referrerpolicy="no-referrer" loading="lazy">
+      </a>
+      <a href="https://www.instagram.com/zu.modafitness/p/DS7j_4nDtjU/" target="_blank" rel="noopener" class="insta-item">
+        <img src="https://instagram.fbsb3-1.fna.fbcdn.net/v/t51.82787-15/611681375_18032776358768270_2564765466625573496_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ccb=7-5&_nc_sid=58cdad&_nc_ohc=5k84LezLmXAQ7kNvwFwYwg3&_nc_oc=Adp5B76-_vJG0MgpNBCy-ydZd9KOPjNY3AjJQFPcHW0LYr6FQUqkzip-k2VV4zGfmJcnSNIbFrEYRUq3-3uRDQzV&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fbsb3-1.fna&_nc_gid=FVgY6JEURzNDznP--nylRQ&_nc_ss=7a32e&oh=00_AfyljCBC7nUxMDIrB9Xdc9qdzxGECkId9AV0nVr24a62qA&oe=69C7FFCA" alt="Look ZU" crossorigin="anonymous" referrerpolicy="no-referrer" loading="lazy">
+      </a>
+      <a href="https://www.instagram.com/zu.modafitness/reel/DR0HAG8En-s/" target="_blank" rel="noopener" class="insta-item">
+        <img src="https://instagram.fbsb3-1.fna.fbcdn.net/v/t51.71878-15/590535780_1235003478477449_7691616849793292737_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&ccb=7-5&_nc_sid=58cdad&_nc_ohc=fETn7HDgfoIQ7kNvwGbYJ2S&_nc_oc=Adr1CAeINrkglMm_rUd6jz3Rt3HV1dry0ZR4S-QAi4_8xvXFJWOdXcVjaOF2q4UVyjwizo8m5EjX2hzgxG9oYmty&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fbsb3-1.fna&_nc_gid=FVgY6JEURzNDznP--nylRQ&_nc_ss=7a32e&oh=00_Afxha3vNb_XaXt8XbJKxgPg1ic9FOC8YnhkTPE2p61-CTQ&oe=69C7D2AC" alt="Macaquinho Haze" crossorigin="anonymous" referrerpolicy="no-referrer" loading="lazy">
+      </a>
+    </div>
+    <div class="insta-cta reveal">
+      <a href="https://www.instagram.com/zu.modafitness/" target="_blank" rel="noopener">Seguir @zu.modafitness &#x1F49C; &#x2192;</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-label reveal">Dúvidas</span>
+      <h2 class="section-title reveal">Perguntas <span class="text-purple">frequentes</span></h2>
+      <p class="section-subtitle reveal">Tudo que você precisa saber antes de garantir seu look.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Tem transparência?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Nenhuma! Todas as nossas peças são confeccionadas com malhas premium (Yoggy, Nagoya, Wonder) que garantem zero transparência. Pode agachar, fazer leg press — sem preocupação.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal reveal-delay-1">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Como escolher o tamanho certo?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Chama no WhatsApp (61) 99839-7974! Enviamos nossa tabela de medidas e te ajudamos a escolher o tamanho perfeito pro seu corpo. Atendimento personalizado.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal reveal-delay-2">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Posso retirar na loja ou entregam?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Sim para ambos! Nossa loja fica no Guará II (QE 34). Também fazemos entrega em todo o DF e retirada na porta. Para outras regiões, enviamos pelos Correios. Horário: Seg-Sáb 09h-18h.</p>
+        </div>
+      </div>
+      <div class="faq-item reveal reveal-delay-3">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Como comprar?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Super simples: escolha o look que mais gostou, clique em "Chamar no WhatsApp" e pronto. A gente cuida de tudo — tamanho, pagamento e entrega. Aceitamos Pix, cartão e transferência.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final" id="contato">
+  <div class="container">
+    <div class="cta-box">
+      <span class="section-label reveal">Garanta o seu</span>
+      <h2 class="reveal">Garanta seu <span>look agora</span> &#x1F49C;</h2>
+      <p class="cta-sub reveal">Estoque limitado. Deixe seu contato e fale direto com a gente no WhatsApp.</p>
+      <form class="cta-form reveal" id="ctaForm" onsubmit="handleSubmit(event)">
+        <input type="text" name="nome" placeholder="Seu nome" required autocomplete="given-name">
+        <input type="tel" name="whatsapp" placeholder="Seu WhatsApp (DDD + número)" required autocomplete="tel">
+        <button type="submit" class="btn-primary">Falar no WhatsApp &#x1F4AC;</button>
+      </form>
+      <p class="cta-secure reveal">&#x1F512; Seus dados estão seguros e não serão compartilhados.</p>
+    </div>
+  </div>
+</section>
+
+<!-- INFO BAR -->
+<div class="info-bar">
+  <div class="container">
+    <div class="info-items">
+      <div class="info-item">
+        <span class="icon">&#x1F4CD;</span>
+        <span>Guará II, QE 34 — Brasília, DF</span>
+      </div>
+      <div class="info-item">
+        <span class="icon">&#x1F4F1;</span>
+        <strong>(61) 99839-7974</strong>
+      </div>
+      <div class="info-item">
+        <span class="icon">&#x1F552;</span>
+        <span>Seg-Sáb 09h às 18h</span>
+      </div>
+      <div class="info-item">
+        <span class="icon">&#x2B50;</span>
+        <span>5.0 no Google (78 avaliações)</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo">
+          <img src="https://instagram.fbsb3-1.fna.fbcdn.net/v/t51.2885-19/464567637_1671383790074188_5039623939608726147_n.jpg" alt="ZU Moda Fitness" class="logo-img" crossorigin="anonymous" referrerpolicy="no-referrer">
+          <div class="logo-text">ZU <em>Moda Fitness</em></div>
+        </div>
+        <p>Moda fitness feminina com praticidade e elegância. Loja física no Guará II, Brasília — DF. Entrega em todo o DF.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <a href="#produtos">Coleção</a>
+        <a href="#depoimentos">Avaliações</a>
+        <a href="#faq">Dúvidas</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div class="footer-links">
+        <h4>Redes & Contato</h4>
+        <a href="https://www.instagram.com/zu.modafitness/" target="_blank" rel="noopener">Instagram @zu.modafitness</a>
+        <a href="https://www.threads.com/@zu.modafitness" target="_blank" rel="noopener">Threads @zu.modafitness</a>
+        <a href="https://wa.me/5561998397974" target="_blank" rel="noopener">WhatsApp (61) 99839-7974</a>
+        <a href="https://maps.app.goo.gl/9c2jqFM3v6QYqmCp9" target="_blank" rel="noopener">Google Maps</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 ZU Moda Fitness. Todos os direitos reservados. Guará II, Brasília — DF.
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/5561998397974?text=Oi!%20Quero%20conhecer%20os%20looks%20da%20ZU%20Moda%20Fitness%20%F0%9F%92%9C" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- SCRIPTS -->
+<script>
+// FAQ Toggle
+function toggleFaq(btn) {
+  const item = btn.closest('.faq-item');
+  const isActive = item.classList.contains('active');
+  document.querySelectorAll('.faq-item.active').forEach(el => el.classList.remove('active'));
+  if (!isActive) item.classList.add('active');
+}
+
+// Form -> WhatsApp
+function handleSubmit(e) {
+  e.preventDefault();
+  const form = e.target;
+  const nome = form.nome.value.trim();
+  const whatsapp = form.whatsapp.value.trim();
+  if (!nome || !whatsapp) return;
+  const msg = encodeURIComponent('Oi! Meu nome é ' + nome + ' e quero conhecer os looks da ZU Moda Fitness! Meu WhatsApp: ' + whatsapp + ' 💜');
+  window.open('https://wa.me/5561998397974?text=' + msg, '_blank');
+}
+
+// Scroll Reveal
+const revealElements = document.querySelectorAll('.reveal');
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+revealElements.forEach(el => revealObserver.observe(el));
+
+// Navbar scroll effect
+window.addEventListener('scroll', () => {
+  const navbar = document.getElementById('navbar');
+  if (window.scrollY > 100) {
+    navbar.style.borderBottomColor = 'rgba(139, 92, 246, 0.3)';
+  } else {
+    navbar.style.borderBottomColor = 'rgba(139, 92, 246, 0.15)';
+  }
+}, { passive: true });
+
+// Image fallback
+document.querySelectorAll('img').forEach(img => {
+  img.onerror = function() {
+    this.style.background = 'linear-gradient(145deg, #2a2a2a, #3a3a3a)';
+    this.style.minHeight = '200px';
+    this.alt = 'Imagem do produto';
+  };
+});
+</script>
+
+</body>
+</html>
